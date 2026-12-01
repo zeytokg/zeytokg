@@ -1,0 +1,4 @@
+Upload your two UGC videos here and name them exactly:
+ugc-01.mp4
+ugc-02.mp4
+They will automatically appear in the UGC Showreel section.

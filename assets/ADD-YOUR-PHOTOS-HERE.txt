@@ -1,0 +1,5 @@
+Add your own photos here using these filenames:
+hero.jpg
+look-01.jpg
+beauty-01.jpg
+milan-01.jpg
